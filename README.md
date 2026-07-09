@@ -1,6 +1,6 @@
 # Hello GitHub Practice
 
-This is a smaple project to practice Git and GitHub workflows.
+This is a sample project to practice Git and GitHub workflows.
 
 ## What it does
 
